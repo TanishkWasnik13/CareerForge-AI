@@ -6,7 +6,7 @@ async function authUser(req,res,next){
 
     if(!token){
         return res.status(401).json({
-            message:"Token not peovided"
+            message:"Token not provided"
         })
     }
 
