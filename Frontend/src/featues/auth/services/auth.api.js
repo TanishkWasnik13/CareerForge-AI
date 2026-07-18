@@ -49,7 +49,7 @@ export async function logout(){
 }
 
 
-export async function getme() {
+export async function getMe() {
     try {
         const response = await axios.get("http://localhost:3000/api/auth/get-me",{
             withCredentials:true
