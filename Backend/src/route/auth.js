@@ -17,7 +17,7 @@ authRouter.post("/register",authController.registerUserController)
  * @access Public
  */
 
-authRouter.use("/login",authController.loginUserController)
+authRouter.post("/login",authController.loginUserController)
 
 
 /**
